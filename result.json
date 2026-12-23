@@ -1,7 +1,7 @@
 {
   "status": "error",
   "message": "토큰 응답에 token 없음: {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}",
-  "date": "20261222",
-  "time": "21:58:43",
+  "date": "20261223",
+  "time": "21:36:09",
   "candidates": []
 }
