@@ -1,7 +1,7 @@
 {
   "status": "error",
-  "message": "토큰 응답에 token 없음: {'return_msg': '인증에 실패했습니다[8001:App Key와 Secret Key 검증에 실패했습니다]', 'return_code': 3}",
-  "date": "20261231",
-  "time": "22:29:24",
+  "message": "토큰 발급 실패 HTTP 403: <!DOCTYPE html>\r\n<html lang=\"ko\">\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n</head>\r\n<body>\r\n\r\n<h2>[&#50937;&#49436;&#48708;&#49828; &#54644;&#50808; &#51060;&#50857; &#51228;&#54620; &#50504;",
+  "date": "20270101",
+  "time": "22:53:32",
   "candidates": []
 }
